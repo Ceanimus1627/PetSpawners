@@ -7,8 +7,7 @@ if not success1 then
 end
 
 local success2, err2 = pcall(function()
-    local Spawner = loadstring(game:HttpGet("https://gitlab.com/darkiedarkie/dark/-/raw/main/Spawner.lua"))()
-    Spawner.Load()
+    loadstring(game:HttpGet("https://gitlab.com/darkiedarkie/dark/-/raw/main/Spawner.lua"))()
 end)
 if not success2 then
     warn("[ERROR] Failed to load Spawner script:", err2)
